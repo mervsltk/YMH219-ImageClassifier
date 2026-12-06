@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# Egitim sirasinda olusan gecici dosyalar
+workspace/
+*.zip
+# Egitilmis model repoya konmaz; uygulamadan yeniden egitilir
+model.zip

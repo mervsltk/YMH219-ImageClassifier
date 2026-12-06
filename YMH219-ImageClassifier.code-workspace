@@ -1,0 +1,7 @@
+{
+  "folders": [ { "path": "." } ],
+  "settings": {
+    "files.exclude": { "**/bin": true, "**/obj": true },
+    "dotnet.defaultSolution": "disable"
+  }
+}
